@@ -1,0 +1,8 @@
+[package]
+name = "calculator"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+evalexpr = "13.1.0"
+use = "0.0.1-pre.0"
